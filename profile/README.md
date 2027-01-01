@@ -1,8 +1,8 @@
 # Pragmatic Design
 
-**Raising the bar for how software gets built: more intent, less plumbing.**
+**Raising the bar for software in the age of agents.**
 
-The projects here share one idea: you describe what you want, and a generator or a compiler writes the rest. Each one takes a part of the stack we think can be better and rebuilds it, in the open.
+Agents are changing how software gets built, and much of the stack was designed before them. Each project here takes one problem from that world and tries to solve it as well as it can be solved.
 
 ## Projects
 
@@ -14,9 +14,9 @@ The projects here share one idea: you describe what you want, and a generator or
 
 More projects are on the way.
 
-## Built in the open
+## Open, and built to last
 
-Every project published here is developed in public, with its source available to read, run and learn from. Each repository states its own license. Some are dual-licensed, with a commercial license required above a company-size threshold.
+Everything here is meant to be used: the source is public, and most of it is MIT. Software also has to be maintained, and maintenance has a cost. Where a project needs funding to stay alive, larger companies pay for a commercial license, while individuals, small businesses, education and open-source projects use it for free. Nothing here is a closed product, and nothing will become one.
 
 ## A note on the name
 
